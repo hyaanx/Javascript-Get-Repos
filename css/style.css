@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:root {
+  --main-transition: 0.3s;
+  --main-color: #3b5d50;
+  --yellow-color: #f9bf29;
+  --black-color: #2f2f2f;
+  --bg-green: #dce5e4;
+}
+
+*::selection {
+  background-color: var(--yellow-color);
+  color: black;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  list-style: none;
+  padding: 0;
+}
+
+*:focus {
+  outline: none;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.container {
+  width: 800px;
+  background: #f6f6f6;
+  margin: auto;
+
+  .repos { 
+    display: flex;
+    padding: 20px;
+    background-color: #eee;
+
+   .get-button { 
+    width: 180px;
+    margin-left: 10px;
+    padding: 8px 16px;
+    background-color: #f44336;
+    color: white;
+    text-align: center;
+    border-radius: 12px;
+    cursor: pointer;
+   }
+  }
+
+  .show-data { 
+    padding: 16px;
+    background-color: #e0e0e0;
+
+    .repo-box { 
+      background-color: white;
+      padding: 15px;
+
+      &:not(:last-child) { 
+        margin-bottom: 5px;
+      }
+
+      a, span { 
+        float: right;
+        margin-left: 5px;
+        border-radius: 4px;
+        color: white;
+        font-size: 12px;
+        width: 90px;
+        text-align: center;
+        padding: 4px;
+      }
+
+      a { 
+        background-color: #e91e63;
+      }
+
+      span { 
+        background-color: #006988;
+      }
+    }
+  }
+}
